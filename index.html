@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#a5c3dd" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Haus Langenau · Tim &amp; Alina</title>
+    <link rel="icon" href="./haus.svg" />
+    <script type="module" crossorigin src="./assets/index-DyPVEoeL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-yBRkj172.css">
+  </head>
+  <body>
+    <main id="viewer" aria-label="Hausbesichtigung">
+      <canvas aria-label="Haus und Garten in 3D"></canvas>
+      <div id="pad" aria-hidden="true">
+        <svg
+          viewBox="0 0 110 110"
+          fill="none"
+          stroke="white"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M50 16l5-5 5 5M50 94l5 5 5-5M16 50l-5 5 5 5M94 50l5 5-5 5" /></svg
+        ><i></i>
+      </div>
+      <div id="tips">
+        <span class="desktop"
+          ><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Gehen <b></b>
+          <svg viewBox="0 0 20 24">
+            <rect x="3" y="2" width="14" height="20" rx="7" />
+            <path d="M10 6v4" /></svg
+          >Maus ziehen zum Umsehen</span
+        >
+        <span class="touch">Links gehen · Rechts umsehen</span>
+        <small>Zum Öffnen auf eine Tür schauen</small>
+      </div>
+    </main>
+    <div id="loading">
+      <picture
+        ><source media="(max-aspect-ratio: 1/1)" srcset="hoch.webp" />
+        <img id="poster" src="./garten.webp" alt="Blick aus dem Garten auf die Südterrasse"
+      /></picture>
+      <div id="status" role="status">Haus wird geladen <progress max="100" value="8"></progress></div>
+      <div id="fallback" hidden>
+        <p></p>
+        <nav>
+          <button id="prev" aria-label="Vorheriges Bild">‹</button><span></span
+          ><button id="next" aria-label="Nächstes Bild">›</button>
+        </nav>
+        <button id="retry">Erneut versuchen</button>
+      </div>
+    </div>
+    <header>
+      <div class="brand">
+        <img src="./haus.svg" alt="" width="42" height="42" />
+        <div>Haus Langenau<small>TIM &amp; ALINA</small></div>
+      </div>
+      <div class="actions">
+        <button id="walk" hidden>
+          <svg class="flyIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 3 3 10l8 3 3 8zM11 13 21 3" />
+          </svg>
+          <svg class="walkIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="14" cy="4" r="2" />
+            <path d="M5 13l2-4 5-1 4 5 4 1M12 8l-2 7 5 2 2 5M10 15l-1 4-5 3" />
+          </svg>
+          <span>Fliegen</span>
+        </button>
+        <button id="section" hidden aria-pressed="false" aria-controls="sectionTools">
+          <svg viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5" /></svg>
+          <span>Skelett</span>
+        </button>
+        <button id="reset" hidden>
+          <svg viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 1 1 .8 6M4 4v6h6" /></svg>Zum Start
+        </button>
+      </div>
+    </header>
+    <button id="doorReset" hidden>Türen zurücksetzen</button>
+    <button id="door" hidden><span></span><small></small></button>
+    <div id="notice" role="status" hidden></div>
+    <nav id="sectionTools" aria-label="Skelettansicht" hidden>
+      <div class="floors" role="group" aria-label="Geschoss wählen und zentrieren">
+        <button data-floor="OG" title="Obergeschoss">OG</button>
+        <button data-floor="EG" title="Erdgeschoss">EG</button>
+        <button data-floor="UG" title="Untergeschoss">UG</button>
+      </div>
+      <div class="lens" role="group" aria-label="Ansicht anpassen">
+        <button id="out" aria-label="Verkleinern">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14" /></svg>
+        </button>
+        <button id="in" aria-label="Vergrößern">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></svg>
+        </button>
+        <button id="fit" aria-label="Zentrieren" title="Zentrieren">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+        </button>
+        <button id="tilt" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><path d="M2 18h20L18 6H6zM9 12l3-3 3 3" /></svg>Neigen
+        </button>
+      </div>
+    </nav>
+    <aside id="stats" hidden>
+      <button id="toggle" aria-expanded="false">
+        <span id="fps">– FPS</span><svg viewBox="0 0 24 24"><path d="M2 12h5l4-9 4 18 3-9h4" /></svg>
+      </button>
+      <div hidden id="details"><output></output><button id="run">60 s messen</button></div>
+    </aside>
+    <div hidden id="warning">Einige Details fehlen. <button id="again">Erneut versuchen</button></div>
+  </body>
+</html>

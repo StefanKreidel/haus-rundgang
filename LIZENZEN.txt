@@ -1,0 +1,63 @@
+Three.js
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+meshoptimizer
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Möbel von tevy (CC0-1.0)
+https://tevy.dev/models/armchair/v1/lod0.glb
+https://tevy.dev/models/corner-sofa/v1/lod2.glb
+https://tevy.dev/models/double-bed/v1/lod1.glb
+https://tevy.dev/models/estate-car/v1/lod1.glb
+https://tevy.dev/models/nightstand/v2/lod1.glb
+https://tevy.dev/models/office-chair/v1/lod1.glb
+https://tevy.dev/models/potted-aspidistra/v1/lod0.glb
+https://tevy.dev/models/ribbed-white-vase/v1/lod1.glb
+https://tevy.dev/models/rumpled-single-bed/v1/lod2.glb
+https://tevy.dev/models/step-through-shopping-bicycle/v1/lod0.glb
+https://tevy.dev/models/toilet/v1/lod1.glb
+https://tevy.dev/models/tool-chest-bench/v1/lod1.glb
+https://tevy.dev/models/treadmill/v1/lod1.glb
+https://tevy.dev/models/upright-book-row/v1/lod1.glb
+https://tevy.dev/models/wardrobe/v2/lod0.glb
+https://tevy.dev/models/washing-machine/v1/lod1.glb

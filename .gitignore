@@ -1,0 +1,32 @@
+# Nur fertige Webdateien und Hinweise veröffentlichen.
+*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/haus.svg
+!/garten.webp
+!/hoch.webp
+!/Garten_v06.webp
+!/Kinderzimmer_v06.webp
+!/Kueche_v06.webp
+!/UG_Sport_v06.webp
+!/Wohnzimmer_v07.webp
+!/LIZENZEN.txt
+!/assets/
+!/assets/index-*.js
+!/assets/index-*.css
+!/v08/
+!/v08/*.bin
+!/v08/*.webp
+
+# macOS, versteckte Dateien, lokale Konfiguration und Sicherungen
+.*
+!/.gitignore
+!/.nojekyll
+.DS_Store
+._*
+__MACOSX/
+node_modules/
+*.log
+*.bak
+*~
