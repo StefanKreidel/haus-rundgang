@@ -18,6 +18,9 @@
 !/v08/
 !/v08/*.bin
 !/v08/*.webp
+!/v08/*.ktx2
+!/v08/c/
+!/v08/c/*.bin
 
 # macOS, versteckte Dateien, lokale Konfiguration und Sicherungen
 .*
